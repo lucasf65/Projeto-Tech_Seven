@@ -9,7 +9,7 @@ Sistema web completo e responsivo para gestão de agendamentos de um estúdio de
 
 ## Monografia do projeto
 
-[Leia a monografia do Tech Seven (PDF, 46 páginas)](docs/monografia-tech-seven-abnt.pdf).
+[Leia a monografia revisada do Tech Seven (PDF, 48 páginas)](docs/monografia-tech-seven-abnt.pdf).
 
 ---
 
