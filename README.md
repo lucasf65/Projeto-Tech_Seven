@@ -6,6 +6,11 @@
 
 Sistema web completo e responsivo para gestão de agendamentos de um estúdio de manicure. Desenvolvido para otimizar o fluxo de trabalho da profissional (Carol) e proporcionar uma experiência de agendamento premium e sem fricção para as clientes.
 
+
+## Monografia do projeto
+
+[Leia a monografia do Tech Seven (PDF, 46 páginas)](docs/monografia-tech-seven-abnt.pdf).
+
 ---
 
 ## 📑 Índice
